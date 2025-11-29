@@ -106,14 +106,4 @@ Esse script inclui exemplos de:
 - Universo com mais personagens;
 - Quantos personagens possuem mais de 3 equipamentos.
 
----
 
-## Entregas
-
-- ✅ Código de higienização e normalização (`scripts/*.js`);
-- ✅ Arquivo `nerd_universe_clean.json` com dados tratados;
-- ✅ Documentação mínima (`README.md` + `docs/enunciado.md`).
-
-Você só precisa subir essa estrutura para o **GitHub** e, se quiser, ajustar algum detalhe de regra de negócio que o professor peça.
-
-Bom trabalho no Conselho Supremo da Galáxia 🚀🪐
